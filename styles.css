@@ -1,0 +1,56 @@
+#spots-table tbody {
+    font-family: Arial, sans-serif;
+    color: #fdfbfb;
+    font-size: 16px;
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    background-color: rgba(94, 56, 15, 0.5);
+    opacity: 0.9;
+}
+body {
+    background-color: #84b5e0;
+    margin: 20px;
+    background-image: url("https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/san-diego-letters-and-photocollage-delphimages-photo-creations.jpg");
+}
+h1 {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #ffffff;
+    text-align: center;
+    font-size: 36px;
+}
+th {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    text-decoration: underline;
+    background-color: #a5700d;
+    color: white;
+    padding: 10px;
+    border: 1px solid #dddddd;
+}
+td {
+    padding: 10px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+tr:hover{
+    background-color: #bd8121;
+    color: #010101;
+
+}
+button.locBut {
+    background-color: #a5610d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button.locBut:hover {
+    background-color: #efeff2;
+    color: #010101;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
